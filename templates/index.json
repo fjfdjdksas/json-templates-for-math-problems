@@ -1,0 +1,80 @@
+{
+  "arifmetika": {
+    "name": "Арифметика",
+    "icon": "🔢",
+    "file": "arifmetika.json",
+    "count": 5
+  },
+  "drobi": {
+    "name": "Дроби",
+    "icon": "🔣",
+    "file": "drobi.json",
+    "count": 2
+  },
+  "protsenty": {
+    "name": "Проценты",
+    "icon": "💯",
+    "file": "protsenty.json",
+    "count": 2
+  },
+  "uravneniya": {
+    "name": "Уравнения",
+    "icon": "📐",
+    "file": "uravneniya.json",
+    "count": 5
+  },
+  "geometriya": {
+    "name": "Геометрия",
+    "icon": "📏",
+    "file": "geometriya.json",
+    "count": 4
+  },
+  "dvizhenie": {
+    "name": "Движение",
+    "icon": "🚗",
+    "file": "dvizhenie.json",
+    "count": 2
+  },
+  "rabota": {
+    "name": "Работа",
+    "icon": "🔧",
+    "file": "rabota.json",
+    "count": 1
+  },
+  "logika": {
+    "name": "Логика",
+    "icon": "🧩",
+    "file": "logika.json",
+    "count": 2
+  },
+  "trigonometriya": {
+    "name": "Тригонометрия",
+    "icon": "📐",
+    "file": "trigonometriya.json",
+    "count": 2
+  },
+  "logarifmy": {
+    "name": "Логарифмы",
+    "icon": "📊",
+    "file": "logarifmy.json",
+    "count": 2
+  },
+  "proizvodnaya": {
+    "name": "Производная",
+    "icon": "∫",
+    "file": "proizvodnaya.json",
+    "count": 2
+  },
+  "veroyatnost": {
+    "name": "Вероятность",
+    "icon": "🎲",
+    "file": "veroyatnost.json",
+    "count": 2
+  },
+  "prochee": {
+    "name": "Прочее",
+    "icon": "📦",
+    "file": "prochee.json",
+    "count": 1
+  }
+}

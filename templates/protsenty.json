@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Процент от числа",
+    "desc": "% от числа",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "Найдите {a}% от {b}",
+    "answer_expr": "round(Decimal(a)*Decimal(b)/100, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "Число по %",
+    "desc": "Найти число по %",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "{a}% числа равны {b}. Найдите число.",
+    "answer_expr": "round(Decimal(b)*100/Decimal(a), 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  }
+]

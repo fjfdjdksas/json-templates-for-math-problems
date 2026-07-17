@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Совместная работа",
+    "desc": "1/t1 + 1/t2",
+    "grades": [
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "Работа за {a} ч и {b} ч. Вместе:",
+    "answer_expr": "round((a*b)/(a+b), 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Работа"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Площадь прямоугольника",
+    "desc": "S = a·b",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Площадь прямоугольника {a}x{b} см:",
+    "answer_expr": "a * b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Теорема Пифагора",
+    "desc": "a²+b²=c²",
+    "grades": [
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Катеты: {a} и {b}. Гипотенуза:",
+    "answer_expr": "round(sqrt(a**2 + b**2), 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Катет по Пифагору",
+    "desc": "b=√(c²-a²)",
+    "grades": [
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "func_name": "tpl_pythagoras_leg",
+    "category": "Геометрия"
+  },
+  {
+    "name": "Углы треугольника",
+    "desc": "Сумма углов 180°",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "Углы треугольника: {a}° и {b}°. Третий:",
+    "answer_expr": "180 - a - b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Дроби: сложение",
+    "desc": "Сложение дробей",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_frac_add",
+    "category": "Дроби"
+  },
+  {
+    "name": "Дроби: сокращение",
+    "desc": "Сокращение дробей",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_frac_simplify",
+    "category": "Дроби"
+  }
+]

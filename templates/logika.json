@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Логика: две коробки",
+    "desc": "Задачи на части",
+    "grades": [
+      "5",
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_logic_boxes",
+    "category": "Логика"
+  },
+  {
+    "name": "Логика: возраст",
+    "desc": "Задачи на возраст",
+    "grades": [
+      "5",
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_logic_age",
+    "category": "Логика"
+  }
+]

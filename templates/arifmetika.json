@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Сложение",
+    "desc": "Простое сложение",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "{a} + {b} =",
+    "answer_expr": "a + b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Арифметика"
+  },
+  {
+    "name": "Вычитание",
+    "desc": "Вычитание",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "{a} - {b} =",
+    "answer_expr": "a - b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Арифметика"
+  },
+  {
+    "name": "Умножение",
+    "desc": "Умножение",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "{a} * {b} =",
+    "answer_expr": "a * b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Арифметика"
+  },
+  {
+    "name": "Деление",
+    "desc": "Деление",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "{a} ÷ {b} =",
+    "answer_expr": "round(Decimal(a)/Decimal(b), 4)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Арифметика"
+  },
+  {
+    "name": "Порядок действий",
+    "desc": "Скобки и умножение",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_order_ops",
+    "category": "Арифметика"
+  }
+]

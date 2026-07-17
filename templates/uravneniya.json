@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Пропорция",
+    "desc": "Пропорция a/x=b/c",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "func_name": "tpl_prop",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Линейное уравнение",
+    "desc": "a·x + b = c",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "func_name": "tpl_linear",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Квадратное (Виет)",
+    "desc": "x²+px+q=0",
+    "grades": [
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "func_name": "tpl_quadratic",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Система линейных",
+    "desc": "Система 2x2",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Hard"
+    ],
+    "func_name": "tpl_system",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Неравенство линейное",
+    "desc": "ax+b>0",
+    "grades": [
+      "7",
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "func_name": "tpl_ineq_linear",
+    "category": "Уравнения"
+  }
+]
