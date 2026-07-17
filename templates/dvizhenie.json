@@ -35,5 +35,96 @@
       "b"
     ],
     "category": "Движение"
+  },
+  {
+    "name": "Скорость",
+    "desc": "v = S/t",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Расстояние {a} км за {b} ч. Скорость:",
+    "answer_expr": "round(a / b, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Движение"
+  },
+  {
+    "name": "Расстояние",
+    "desc": "S = v·t",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Скорость {a} км/ч, время {b} ч. Расстояние:",
+    "answer_expr": "a * b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Движение"
+  },
+  {
+    "name": "Время",
+    "desc": "t = S/v",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Расстояние {a} км, скорость {b} км/ч. Время:",
+    "answer_expr": "round(a / b, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Движение"
+  },
+  {
+    "name": "Движение вдогонку",
+    "desc": "t = S/(v1-v2)",
+    "grades": [
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Hard"
+    ],
+    "q_template": "Расстояние {a} км. Скорости {b} и {c} км/ч. Догонит через:",
+    "answer_expr": "round(a / (b - c), 2)",
+    "vars": [
+      "a",
+      "b",
+      "c"
+    ],
+    "category": "Движение"
+  },
+  {
+    "name": "Скорость по течению",
+    "desc": "v по течению",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Собств. скорость {a} км/ч, течение {b} км/ч. По течению:",
+    "answer_expr": "a + b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Движение"
   }
 ]
